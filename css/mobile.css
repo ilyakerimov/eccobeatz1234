@@ -1,0 +1,57 @@
+@media (max-aspect-ratio: 5/4) {
+  .portrait { top: 45%; width: max(112.5vw,110svh); transform: translate(-56%, -48%); }
+}
+@media (max-width: 760px) {
+  :root { --edge: 5.13vw; --ui: clamp(14px, 4vw, 18px); --body: clamp(16px,4.36vw,22px); }
+  .hero { min-height: 480px; padding-block: 20px 4.9vh; }
+  .portrait { width: max(115vw,100svh,480px); top: 45.7%; transform: translate(-56.8%, -45.7%); }
+  .bar nav, .bar .social { display: none; }
+  .bar [data-open] { display: inline-flex; }
+  .mark { font-size: 42px; }
+  .wordmark { font-size: 21.23vw; }
+  .now { margin-top: 5.5vw; }
+  .single { display: flex; flex-direction: column; padding: 7vw var(--edge) 13vw; }
+  .single .meta { order: -1; margin: 0 0 6vw; }
+  .single .art { width: 100%; }
+  .details h2 { font-size: 16.4vw; margin-top: 6vw; }
+  .artist { margin: 5vw 0 2vw; font-weight: 800; }
+  .details p:last-child { font-size: .9em; }
+  .listen { gap: 5vw; margin: 8vw 0 0; font-size: .86em; }
+  .button { width: 47vw; height: 54px; font-size: var(--ui); }
+  .releases { height: max(328vw,1100px); }
+  .catalog-title { top: 2.4%; }
+  .catalog-title h2, .heading h2 { font-size: 18.5vw; }
+  .catalog-title .meta { margin-top: 4vw; }
+  .zdes-na-veka { width: 89.74%; top: 14.06%; }
+  .item:not(.zdes-na-veka) { font-size: clamp(12px,3.55vw,18px); }
+  .item:not(.zdes-na-veka) .caption { font-size: .88em; }
+  .yasen { top: 47.9%; left: var(--edge); width: 40%; }
+  .planety { top: 51.56%; width: 43.08%; }
+  .ten { top: 70.7%; width: 42.56%; }
+  .strannye-tabu { top: 73.75%; right: var(--edge); left: auto; width: 40%; }
+  .all { bottom: 3%; left: var(--edge); right: auto; }
+  .clips { height: max(264vw,915px); }
+  .heading { top: 3.6%; }
+  .millennial { top: 14.08%; width: 89.74%; }
+  .millennial .art { aspect-ratio: .761; }
+  .ploskozemelec { top: 68%; width: 41%; left: var(--edge); }
+  .vtp { top: 72%; width: 43.08%; }
+  .vtp .art { aspect-ratio: .8; }
+  .about { display: flex; flex-direction: column-reverse; }
+  .bio-photo { height: 79.49vw; }
+  .bio-photo img { width: 105%; left: -2.5%; top: -7%; }
+  .story { padding: 9vw var(--edge) 15vw; }
+  .story h2 { font-size: 17vw; }
+  .story p { margin: 7vw 0; }
+  footer { padding-block: 8vw; }
+  footer nav { display: grid; grid-template-columns: 1fr auto; margin-bottom: 12vw; }
+  footer .back { grid-area: 1/2; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art, .bio-photo { clip-path: none !important; }
+  *, *::before, *::after { transition: none !important; }
+}
+@media print {
+  #smooth-wrapper, #smooth-content { position: static !important; height: auto !important; transform: none !important; }
+}
+
